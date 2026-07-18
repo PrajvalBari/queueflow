@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Patient Dashboard | MediQueue</title>
+
+<link rel="stylesheet" href="dashboard.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-solid fa-heart-pulse"></i>
+
+            <span>MediQueue</span>
+
+        </div>
+
+        <ul>
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                Dashboard
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-hospital"></i>
+
+                Clinics
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-calendar-check"></i>
+
+                Appointments
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-ticket"></i>
+
+                Live Token
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-clock-rotate-left"></i>
+
+                History
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-user"></i>
+
+                Profile
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-gear"></i>
+
+                Settings
+
+            </li>
+
+        </ul>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main">
+
+        <!-- Top Navbar -->
+
+        <header class="topbar">
+
+            <div>
+
+                <h1>Hello, Prajval 👋</h1>
+
+                <p>Welcome back to MediQueue</p>
+
+            </div>
+
+            <div class="top-actions">
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-bell"></i>
+
+                </button>
+
+                <button class="icon-btn">
+
+                    <i class="fa-solid fa-moon"></i>
+
+                </button>
+
+                <img src="https://i.pravatar.cc/100?img=12" alt="Profile">
+
+            </div>
+
+        </header>
+
+        <!-- Appointment Card -->
+
+        <section class="appointment-card">
+
+            <div>
+
+                <span>Today's Appointment</span>
+
+                <h2>Dr. Raj Sharma</h2>
+
+                <p>General Physician</p>
+
+            </div>
+
+            <div class="appointment-info">
+
+                <div>
+
+                    <small>Date</small>
+
+                    <h3>18 July</h3>
+
+                </div>
+
+                <div>
+
+                    <small>Time</small>
+
+                    <h3>09:30 AM</h3>
+
+                </div>
+
+                <div>
+
+                    <small>Room</small>
+
+                    <h3>203</h3>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Dashboard Grid -->
+
+        <section class="dashboard-grid">
+
+            <!-- Live Token -->
+
+            <div class="token-card">
+
+                <small>Your Live Token</small>
+
+                <h2>A032</h2>
+
+                <div class="progress">
+
+                    <div class="fill"></div>
+
+                </div>
+
+                <p>Estimated Wait</p>
+
+                <h3>12 Minutes</h3>
+
+            </div>
+
+            <!-- Quick Stats -->
+
+            <div class="stats-card">
+
+                <h3>Appointments</h3>
+
+                <div class="stat">
+
+                    <span>Total</span>
+
+                    <strong>26</strong>
+
+                </div>
+
+                <div class="stat">
+
+                    <span>Completed</span>
+
+                    <strong>22</strong>
+
+                </div>
+
+                <div class="stat">
+
+                    <span>Upcoming</span>
+
+                    <strong>4</strong>
+
+                </div>
+
+            </div>
+
+            <!-- Notifications -->
+
+            <div class="notification-card">
+
+                <h3>Notifications</h3>
+
+                <div class="notification">
+
+                    <i class="fa-solid fa-circle-info"></i>
+
+                    <p>Your appointment starts in 12 minutes.</p>
+
+                </div>
+
+                <div class="notification">
+
+                    <i class="fa-solid fa-check"></i>
+
+                    <p>Blood Report uploaded successfully.</p>
+
+                </div>
+
+            </div>
+
+        </section>
+                <!-- Nearby Clinics -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <h2>Nearby Clinics</h2>
+
+                <a href="#">View All</a>
+
+            </div>
+
+            <div class="clinic-grid">
+
+                <div class="clinic-card">
+
+                    <div class="clinic-top">
+
+                        <i class="fa-solid fa-hospital"></i>
+
+                        <span class="open">Open</span>
+
+                    </div>
+
+                    <h3>CarePlus Clinic</h3>
+
+                    <p>General Physician</p>
+
+                    <div class="clinic-details">
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            1.2 km
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            10 mins
+
+                        </span>
+
+                    </div>
+
+                    <button>Book Appointment</button>
+
+                </div>
+
+                <div class="clinic-card">
+
+                    <div class="clinic-top">
+
+                        <i class="fa-solid fa-tooth"></i>
+
+                        <span class="open">Open</span>
+
+                    </div>
+
+                    <h3>Smile Dental</h3>
+
+                    <p>Dental Specialist</p>
+
+                    <div class="clinic-details">
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            2.5 km
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            20 mins
+
+                        </span>
+
+                    </div>
+
+                    <button>Book Appointment</button>
+
+                </div>
+
+                <div class="clinic-card">
+
+                    <div class="clinic-top">
+
+                        <i class="fa-solid fa-stethoscope"></i>
+
+                        <span class="busy">Busy</span>
+
+                    </div>
+
+                    <h3>LifeCare Hospital</h3>
+
+                    <p>Multi Specialist</p>
+
+                    <div class="clinic-details">
+
+                        <span>
+
+                            <i class="fa-solid fa-location-dot"></i>
+
+                            3.1 km
+
+                        </span>
+
+                        <span>
+
+                            <i class="fa-solid fa-clock"></i>
+
+                            35 mins
+
+                        </span>
+
+                    </div>
+
+                    <button>View Details</button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Appointment History -->
+
+        <section class="section">
+
+            <div class="section-header">
+
+                <h2>Recent Appointments</h2>
+
+                <a href="#">See History</a>
+
+            </div>
+
+            <table class="history-table">
+
+                <thead>
+
+                    <tr>
+
+                        <th>Doctor</th>
+
+                        <th>Date</th>
+
+                        <th>Status</th>
+
+                        <th>Prescription</th>
+
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+
+                        <td>Dr. Raj Sharma</td>
+
+                        <td>10 July</td>
+
+                        <td>
+
+                            <span class="completed">
+
+                                Completed
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <a href="#">
+
+                                Download
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Dr. Neha Patel</td>
+
+                        <td>03 July</td>
+
+                        <td>
+
+                            <span class="completed">
+
+                                Completed
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            <a href="#">
+
+                                Download
+
+                            </a>
+
+                        </td>
+
+                    </tr>
+
+                    <tr>
+
+                        <td>Dr. Amit Shah</td>
+
+                        <td>22 June</td>
+
+                        <td>
+
+                            <span class="cancelled">
+
+                                Cancelled
+
+                            </span>
+
+                        </td>
+
+                        <td>
+
+                            -
+
+                        </td>
+
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </section>
+
+
+
+        <!-- Health Summary -->
+
+        <section class="health-summary">
+
+            <div class="summary-card">
+
+                <i class="fa-solid fa-heart-pulse"></i>
+
+                <h3>Heart Rate</h3>
+
+                <h2>72 bpm</h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <i class="fa-solid fa-droplet"></i>
+
+                <h3>Blood Pressure</h3>
+
+                <h2>120 / 80</h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <i class="fa-solid fa-weight-scale"></i>
+
+                <h3>Weight</h3>
+
+                <h2>68 kg</h2>
+
+            </div>
+
+            <div class="summary-card">
+
+                <i class="fa-solid fa-bed"></i>
+
+                <h3>Sleep</h3>
+
+                <h2>7.8 hrs</h2>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- Health Tips -->
+
+        <section class="tips">
+
+            <div class="tip-card">
+
+                <div>
+
+                    <h3>💧 Stay Hydrated</h3>
+
+                    <p>
+
+                        Drink at least 8 glasses of water every day to stay healthy.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="tip-card">
+
+                <div>
+
+                    <h3>🚶 Walk Daily</h3>
+
+                    <p>
+
+                        A 30-minute walk every day can improve your heart health.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+            <div class="tip-card">
+
+                <div>
+
+                    <h3>🥗 Healthy Diet</h3>
+
+                    <p>
+
+                        Include more fruits and vegetables in your meals.
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="dashboard.js"></script>
+
+</body>
+
+</html>
